@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f1115; color: #e8e8e8; }
+a { color: inherit; }
+.container { max-width: 960px; margin: 0 auto; padding: 24px; }
+.nav { display: flex; gap: 16px; padding: 16px 24px; border-bottom: 1px solid #2a2d34; align-items: center; }
+.nav a { text-decoration: none; opacity: 0.85; }
+.nav .spacer { flex: 1; }
+button, input, select { font-family: inherit; font-size: 14px; }
+button { cursor: pointer; background: #4f7cff; color: white; border: none; padding: 8px 14px; border-radius: 6px; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button.secondary { background: #2a2d34; }
+input, select { padding: 8px 10px; border-radius: 6px; border: 1px solid #2a2d34; background: #1a1c22; color: #e8e8e8; }
+.card { background: #171a20; border: 1px solid #2a2d34; border-radius: 10px; padding: 16px; margin-bottom: 12px; }
+.event-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+
+/* Seat map */
+.seat-map { display: flex; flex-direction: column; gap: 6px; margin: 16px 0; }
+.seat-row { display: flex; gap: 6px; align-items: center; }
+.seat-row .label { width: 24px; opacity: 0.6; }
+.seat {
+  width: 30px; height: 30px; border-radius: 6px; border: none;
+  display: flex; align-items: center; justify-content: center; font-size: 11px;
+}
+.seat.available { background: #2d3a2d; color: #8fdc8f; }
+.seat.held { background: #3a3320; color: #dcc48f; cursor: not-allowed; }
+.seat.booked { background: #3a2020; color: #dc8f8f; cursor: not-allowed; }
+.seat.offered { background: #20343a; color: #8fc9dc; cursor: not-allowed; }
+.seat.selected { background: #4f7cff; color: white; outline: 2px solid #fff; }
+.legend { display: flex; gap: 14px; font-size: 12px; margin-bottom: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 4px; }
+.legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+.timer { font-variant-numeric: tabular-nums; color: #dcc48f; }
